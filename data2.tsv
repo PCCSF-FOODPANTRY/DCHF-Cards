@@ -3,7 +3,6 @@ __LAST_UPDATED__	2026/11/18  Updated by David Chan
 barcode	lastname	firstname	altlastname	altfirstname	actionNote
 -00790	HO	YIMFONG			NEW CLIENT, ISSUE CARD
 -00799	chew	ek hui			NEW CLIENT, ISSUE CARD
--00800	law	yee sing	ye	yin ying	new client, issue new card
 -00797	chen	pei qin	wu	sheng fu	new client, issue new card
 dchf-00684	LI	JIEQING			CLIENT HAS BEEN TRANSFERRED TO CMWA
 DCHF-00623	LIU	LIDENG			CLIENT HAS BEEN TRANSFERRED TO YWAM
@@ -28,3 +27,4 @@ ow-60	huang	xinyi			this client has been transfered to pclc
 -00801	chen	li hong			new client
 -00802	chen	shao hong			new client
 -00803	fang	jianqiong			new client
+-00804	yu	yuying	li	huanlin	new client, not in attendance this week. issue card and serve client

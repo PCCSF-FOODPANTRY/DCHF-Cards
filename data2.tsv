@@ -1,30 +1,138 @@
 __LAST_UPDATED__	PCC DCHF Pantry
 __LAST_UPDATED__	2026/11/18  Updated by David Chan
 barcode	lastname	firstname	altlastname	altfirstname	actionNote
--00790	HO	YIMFONG			NEW CLIENT, ISSUE CARD
 -00799	chew	ek hui			NEW CLIENT, ISSUE CARD
 -00797	chen	pei qin	wu	sheng fu	new client, issue new card
+dchf-00211					client deactivated
 dchf-00684	LI	JIEQING			CLIENT HAS BEEN TRANSFERRED TO CMWA
 DCHF-00623	LIU	LIDENG			CLIENT HAS BEEN TRANSFERRED TO YWAM
--00623		LIU	LIDENG			CLIENT HAS BEEN TRANSFERRED TO YWAM
 DCHF-00222	FENG	WENQIA			CLIENT HAS BEEN TRANSFERRED TO PAHD
--00222	FENG	WENQIA			CLIENT HAS BEEN TRANSFERRED TO PAHD
 DCHF-00194	PAN	CHAO LIAN			CLIENT HAS BEEN TRANSFERRED TO PAHD
--00194	PAN	CHAO LIAN			CLIENT HAS BEEN TRANSFERRED TO PAHD
 DCHF-00418	WU	HAODE			CLIENT DEACTIVATED
--00418	WU	HAODE			CLIENT DEACTIVATED
 DCHF-00591	ZHU	XING RU			CLIENT DEACTIVATED
--00591	ZHU	XING RU			CLIENT DEACTIVATED
 DCHF-00594	YUEN	WING TAI			CLIENT DEACTIVATED
--00594	YUEN	WING TAI			CLIENT DEACTIVATED
 DCHF-00498	SU	YAN FEN			CLIENT DEACTIVATED
--00498	SU	YAN FEN			CLIENT DEACTIVATED
 DCHF-00637	LEUNG	ANN			CLIENT DEACTIVATED
--00637	LEUNG	ANN			CLIENT DEACTIVATED
 DCHF-00573	HUANG	XINYI			CLIENT DEACTIVATED
--00573	HUANG	XINYI			this client has been transfered to PCLC
-ow-60	huang	xinyi			this client has been transfered to pclc
--00801	chen	li hong			new client
--00802	chen	shao hong			new client
--00803	fang	jianqiong			new client
--00804	yu	yuying	li	huanlin	new client, not in attendance this week. issue card and serve client
+DCHF-00573	HUANG	XINYI			this client has been transfered to PCLC
+-00800					client has been transfered to PAHD
+-00804	yu	yuying	li	huanlin	new client
+-00805	zhen	xiaoling	su	chong sinh	new client
+-00806	zhao	guoxiong	wu	yue xiu	new client
+-00807	tan	xiao ci			new client however not in PES yet
+dchf-00066					swap card
+dchf-00069					swap card
+dchf-00077					swap card
+dchf-00088					swap card
+dchf-00104					swap card
+dchf-00331					swap card
+dchf-00342					swap card
+dchf-00354					swap card
+dchf-00457					swap card
+dchf-00470					swap card
+dchf-00552					swap card
+dchf-00561					swap card
+dchf-00583					swap card
+dchf-00585					swap card
+dchf-00587					swap card
+dchf-00606					swap card
+dchf-00624					swap card
+dchf-00640					swap card
+dchf-00734					swap card
+dchf-00738					swap card
+dchf-00799					swap card
+dchf-00212					swap card
+dchf-00214					swap card
+dchf-00215					swap card
+dchf-00220					swap card
+dchf-00221					swap card
+dchf-00223					swap card
+dchf-00228					swap card
+dchf-00229					swap card
+dchf-00244					swap card
+dchf-00273					swap card
+dchf-00306					swap card
+dchf-00401					swap card
+dchf-00415					swap card
+dchf-00449					swap card
+dchf-00453					swap card
+dchf-00459					swap card
+dchf-00509					swap card
+dchf-00544					swap card
+dchf-00559					swap card
+dchf-00624					swap card
+dchf-00570					swap card
+dchf-00601					swap card
+dchf-00613					swap card
+dchf-00627					swap card
+dchf-00633					swap card
+dchf-00709					swap card
+dchf-00715					swap card
+dchf-00718					swap card
+dchf-00015					swap card
+dchf-00018					swap card
+dchf-00088					swap card
+dchf-00040					swap card
+dchf-00043					swap card
+dchf-00049					swap card
+dchf-00353					swap card
+dchf-00371					swap card
+dchf-00423					swap card
+dchf-00448					swap card
+dchf-00556					swap card
+dchf-00586					swap card
+dchf-00703					swap card
+dchf-00750					swap card
+dchf-00791					swap card
+dchf-00797					swap card
+dchf-00108					swap card
+dchf-00118					swap card
+dchf-00123					swap card
+dchf-00124					swap card
+dchf-00128					swap card
+dchf-00146					swap card
+dchf-00276					swap card
+dchf-00438					swap card
+dchf-00493					swap card
+dchf-00551					swap card
+dchf-00562					swap card
+dchf-00566					swap card
+dchf-00572					swap card
+dchf-00590					swap card
+dchf-00592					swap card
+dchf-00593					swap card
+dchf-00638					swap card
+dchf-00657					swap card
+dchf-00666					swap card
+dchf-00667					swap card
+dchf-00682					swap card
+dchf-00690					swap card
+dchf-00693					swap card
+dchf-00721					swap card
+dchf-00751					swap card
+dchf-00770					swap card
+dchf-00186					swap card
+dchf-00192					swap card
+dchf-00199					swap card
+dchf-00376	hom	sun lan	tan	carmen	swap card this one has two portions if needed
+dchf-00407					swap card
+dchf-00410					swap card
+dchf-00436					swap card
+dchf-00370	liang	jin lian	tan	carmen	swap purple card -00376
+dchf-00447					swap card
+dchf-00465					swap card
+dchf-00491					swap card
+dchf-00499					swap card
+dchf-00510					swap card
+dchf-00521					swap card
+dchf-00527					swap card
+dchf-00529					swap card
+dchf-00532					swap card
+dchf-00558					swap card
+dchf-00563					swap card
+dchf-00569					swap card
+dchf-00597					swap card
+dchf-00604					swap card
+dchf-00615					swap card
+dchf-00679					swap card
+dchf-00686					swap card
